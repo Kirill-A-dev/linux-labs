@@ -1,22 +1,48 @@
 # Linux Labs
 
-Practical Linux and Bash exercises completed during my DevOps learning path.
+Учебный репозиторий с практическими лабораторными работами по Linux, Bash и автоматизации.
 
-## Labs
+Здесь я отрабатываю работу с командной строкой, файловой системой, процессами, правами доступа, Bash-скриптами и запуском приложений из терминала.
+
+## Лабораторные работы
 
 ### Bash Service CLI
 
-A Bash wrapper for running a Python service management CLI.
+Bash-оболочка для запуска Python-приложения управления сервисами.
 
-Practiced:
+В лабораторной реализовано:
 
-- Bash scripts
-- executable permissions
-- positional arguments
-- conditional statements
-- running Python from Bash
-- script-relative paths
-- subshells
-- automated test execution
+- запуск Bash-скрипта через `./run.sh`;
+- использование `shebang`;
+- права выполнения через `chmod +x`;
+- позиционные аргументы `$1` и `$2`;
+- конструкции `if`, `elif`, `else`;
+- запуск Python-команд из Bash;
+- команды `list`, `status`, `start`, `stop`, `test`;
+- обработка неизвестных команд;
+- определение директории скрипта через `SCRIPT_DIR`;
+- запуск тестов через `pytest`;
+- использование подоболочки;
+- работа скрипта из разных директорий.
 
-Directory: [`bash_service_cli`](./bash_service_cli)
+Папка лабораторной:
+
+[`bash_service_cli`](./bash_service_cli)
+
+## Используемые технологии
+
+- Linux
+- Bash
+- Python
+- Git
+- GitHub
+- pytest
+- JSON
+
+## Цель репозитория
+
+Получить практические навыки Linux и Bash для дальнейшей работы на стартовой технической позиции в IT.
+
+## Автор
+
+Кирилл Анисимов
